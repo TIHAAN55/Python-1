@@ -1,0 +1,28 @@
+name = "Penguin"
+age = 15
+is_student = True
+weight = 18.5
+
+print("Name:", name)
+print("Data type of Name is",
+type(name))
+print("Age:", age)
+print("Data type of age is",
+type(age))
+print("is_student", is_student)
+print("Data type of is_student is",
+type(is_student))
+print("Weight:", weight)
+print("Data type of weight is",
+type(weight))
+
+
+print("\n after type casting........")
+age = str(age)
+print(age)
+print("Data type of age is",
+type(age))
+weight = str(weight)
+print(weight)
+print("Data type of weight is",
+type(weight))
